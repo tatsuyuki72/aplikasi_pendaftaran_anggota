@@ -1,0 +1,42 @@
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.exe
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.deps.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.runtimeconfig.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.AssemblyReference.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi_Pendaftaran_Anggota.Form1.resources
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.GenerateResource.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.AssemblyInfoInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.AssemblyInfo.cs
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\refint\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.genruntimeconfig.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\ref\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.exe
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.deps.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.runtimeconfig.json
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\System.Text.Encoding.CodePages.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\runtimes\freebsd\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\runtimes\linux\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\runtimes\osx\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Data.Odbc.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\bin\Debug\net6.0-windows\runtimes\win\lib\net6.0\System.Text.Encoding.CodePages.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.AssemblyReference.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi_Pendaftaran_Anggota.Form1.resources
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.GenerateResource.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.AssemblyInfoInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.AssemblyInfo.cs
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.csproj.CopyComplete
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\refint\Aplikasi Pendaftaran Anggota.dll
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.pdb
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\Aplikasi Pendaftaran Anggota.genruntimeconfig.cache
+C:\Users\ACER\Documents\Sekolah\Kuliah\Tugas\Program\Latihan 2 CRUD\Aplikasi Pendaftaran Anggota\Aplikasi Pendaftaran Anggota\obj\Debug\net6.0-windows\ref\Aplikasi Pendaftaran Anggota.dll

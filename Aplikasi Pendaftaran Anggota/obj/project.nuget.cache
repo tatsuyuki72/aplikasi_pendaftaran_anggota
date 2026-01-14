@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "kY2NxY989vaLRjpRqtvu1govqMaDThZoTonof/fftHD7QF46TgsgQCVRaFAjB+r4f/2qpmlFTiTGfR9mRbDv4w==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ACER\\Documents\\Sekolah\\Kuliah\\Tugas\\Program\\Latihan 2 CRUD\\Aplikasi Pendaftaran Anggota\\Aplikasi Pendaftaran Anggota\\Aplikasi Pendaftaran Anggota.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ACER\\.nuget\\packages\\system.data.odbc\\7.0.0\\system.data.odbc.7.0.0.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\ACER\\.nuget\\packages\\system.text.encoding.codepages\\7.0.0\\system.text.encoding.codepages.7.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
